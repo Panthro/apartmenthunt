@@ -19,6 +19,7 @@
     },
     "size": 59,
     "photos": [
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261217-2DsiioIS2e-420x280.jpg",
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20260908-X0CsLXUsMt-420x280.jpg",
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20260908-ULDRr0lNEF-420x280.jpg",
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20260908-FoI1kEIVqK-420x280.jpg",
@@ -48,7 +49,11 @@
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20260908-HIHFPowRvh-420x280.jpg",
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261105-LF6mWP1M5B-420x280.jpg",
       "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20260908-cWZbh8eI6n-420x280.jpg",
-      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261105-ilP5yRPLhy-420x280.jpg"
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261105-ilP5yRPLhy-420x280.jpg",
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261217-jn0AovMHCB-420x280.jpg",
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261217-c1PfAaAXtQ-420x280.jpg",
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261217-BeYPHmGKJy-420x280.jpg",
+      "https://s3-eu-west-1.amazonaws.com/housfy/prod/property-img/997776/997776-housfy-20261217-6lcawMQi4u-420x280.jpg"
     ],
     "numberOfBedrooms": 3,
     "numberOfBathrooms": 1,
